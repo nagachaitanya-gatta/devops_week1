@@ -64,3 +64,92 @@
    64  git commit -m "Day 1: Linux Fundamentals - file system navigation"
    65  mkdir -p devops_week1/day1
    66  history> devops_week1/day1/commands_day1.txt
+   67  echo "Day1: Linux Fundamentals - files system navigation" > devops_week1/day1/README.md
+   68  git init
+   69  git add .
+   70  git commit -m "Day 1: Linux Fundamentals - file system navigation"
+   71  git push orgin main
+   72  git push origin main
+   73  git branch
+   74  git branch -M main
+   75  git remote add origin https://github.com/nagachaitanya-gatta/devops_week1.git
+   76  git push -u origin main
+   77  git remote add origin https://github.com/nagachaitanya-gatta/devops_week1.git
+   78  git config --global user.name "nagachaitanya-gatta"
+   79  git config --global user.email "nagachaitanya.gatta@gmail.com"
+   80  git init
+   81  git add .
+   82  git commit -m "Day 1: Linux Fundamentals - file system navigation"
+   83  git push -u origin main
+   84  clear
+   85  ssh-keygen -t ed25519 -C "nagachaitanya.gatta@gmail.com"
+   86  cd ../
+   87  ssh-keygen -t ed25519 -C "nagachaitanya.gatta@gmail.com"
+   88  eval "$(ssh-agent -s)"
+   89  ssh-add ~/.ssh/id_ed25519
+   90  s
+   91  ls
+   92  eval "$(ssh-agent -s)"
+   93  ssh-add ~/.ssh/id_ed25519
+   94  ssh-add ~/.ssh/sshkey
+   95  xclip -sel clip < ~/.ssh/sshkey.pub
+   96  xclip -sel clip < ~/sshkey.pub
+   97  sudo apt install xclip
+   98  xclip -sel clip < ~/sshkey.pub
+   99  git remote set-url origin git@github.com:nagachaitanya-gatta/devops_week1.git
+  100  aga-chaitanya-gatta@naga-chaitanya-gatta-ubuntu:~$ git remote set-url origin git@github.com:nagachaitanya-gatta/devops_week1.git
+  101  fatal: not a git repository (or any of the parent directories): .git
+  102  cd ~/devops_week1/
+  103  ls -a
+  104  git init
+  105  git branch
+  106  git remote add origin git@github.com:nagachaitanya-gatta/devops_week1.git
+  107  # Update (reset) the remote to SSH
+  108  git remote set-url origin git@github.com:nagachaitanya-gatta/devops_week1.git
+  109  git remote -v
+  110  git branch -M main
+  111  git push -u origin main 
+  112  ls -la ~/.ssh || true
+  113  ssh-add -l || echo "ssh-agent has no keys loaded or ssh-agent not running"
+  114  ssh-keygen -t ed25519 -C "nagachaitanya.gatta@gmail.com"
+  115  eval "$(ssh-agent -s)"
+  116  ssh-add ~/.ssh/id_ed25519
+  117  eval $(ssh-agent -s)
+  118  ssh-add ~/.ssh/id_ed25519
+  119  eval $(ssh-agent -s)
+  120  ssh-add ~/.ssh/id_ed25519/dev_ops.pub
+  121  ssh-add ~/.ssh/dev_ops.pub
+  122  ls
+  123  cat ~/.ssh/id_ed25519.pub
+  124  ssh-add ~/.ssh/id_ed25519
+  125  gen -t ed25519 -C "gnagachaitanya.gatta@gmail.com"
+  126  ssh key-gen -t ed25519 -C "gnagachaitanya.gatta@gmail.com"
+  127  ssh-keygen -t ed25519 -C "gnagachaitanya.gatta@gmail.com"
+  128  eval $(ssh-agent -s)
+  129  cd ../
+  130  cd /home/naga-chaitanya-gatta/.ssh/id_ed25519
+  131  cd ../
+  132  cd naga-chaitanya-gatta/
+  133  ls
+  134  cd .ssh/id_ed25519
+  135  eval "$(ssh-agent -s)"
+  136  ssh-add ~/.ssh/id_ed25519
+  137  xclip -sel clip < ~/.ssh/id_ed25519.pub
+  138  ssh -T git@github.com
+  139  cd ~/devops_week1
+  140  git remote set-url origin git@github.com:nagachaitanya-gatta/devops_week1.git
+  141  git branch -M main
+  142  git add .
+  143  git commit -m "Day 1: Linux fundamentals - file system navigation" || echo "nothing to commit"
+  144  git push -u origin main
+  145  git remote set-url origin git@github.com:nagachaitanya-gatta/devops_week1.git
+  146  git branch -M main
+  147  git add .
+  148  git commit -m "Day 1: Linux fundamentals - file system navigation" || echo "nothing to commit"
+  149  git push -u origin main
+  150  git remote -v
+  151  git branch --show-current
+  152  ssh -T git@github.com
+  153  git remote set-url origin git@github.com:nagachaitanya-gatta/devops_week1.git
+  154  git push -u origin main
+  155  history> devops_week1/day1/commands_day1.txt
