@@ -1,0 +1,66 @@
+    1  lsblk
+    2  df-h
+    3  sudo apt update && sudo apt upgrade -y
+    4  sudo run apt-get update
+    5  run apt-get update
+    6  sudo apt update
+    7  sudo apt upgrade --fix-missing -y
+    8  sudo apt clean
+    9  sudo apt autoclean
+   10  sudo apt update
+   11  sudo sed -i 's|http://.*.ubuntu.com|http://archive.ubuntu.com|g' /etc/apt/sources.list
+   12  sudo apt update
+   13  sudo apt install -y git
+   14  git --version
+   15  git config --global user.name "Naga Chaitanya Gatta"
+   16  git config --global user.email "nagachaitanya.gatta@gmail.com"
+   17  git config --global user.name "Naga Chaitanya Gatta"
+   18  git config --global user.email "nagachaitanya.gatta@gmail.com"
+   19  sudo apt remove docker docker-engine docker.io containerd runc
+   20  sudo apt update
+   21  sudo apt install -y docker.io
+   22  sudo systemctl enable docker --now
+   23  sudo usermod -aG docker $USER
+   24  sudo apt install -y docker-compose
+   25  sudo snap install kubectl --classic
+   26  curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+   27  sudo install minikube-linux-amd64 /usr/local/bin/minikube
+   28  curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+   29  sudo install minikube-linux-amd64 /usr/local/bin/minikube
+   30  curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+   31  sudo apt install curl
+   32  curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+   33  sudo install minikube-linux-amd64 /usr/local/bin/minikube
+   34  minikube start --driver=docker
+   35  sudo snap install terraform --classic
+   36  sudo apt install -y ansible
+   37  sudo apt update
+   38  sudo apt install -y openjdk-17-jdk
+   39  wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -
+   40  sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
+   41  sudo apt update
+   42  sudo apt install -y jenkins
+   43  sudo systemctl enable jenkins --now
+   44  sudo snap install code --classic
+   45  sudo snap install aws-cli --classic
+   46  sudo snap install postman
+   47  pwd
+   48  mkdir devops_week1
+   49  cd devops_week1/
+   50  touch file1.txt
+   51  touch file2.txt
+   52  mkdir configs logs scripts
+   53  mv file1.txt configs/
+   54  mv file2.txt logs/
+   55  ls
+   56  cp configs/file1.txt scripts/file1_copy.txt
+   57  mv logs/file2.txt logs/system.log 
+   58  rm scripts/file1_copy.txt 
+   59  rmdir scripts
+   60  ls -r
+   61  git init
+   62  git add
+   63  git add .
+   64  git commit -m "Day 1: Linux Fundamentals - file system navigation"
+   65  mkdir -p devops_week1/day1
+   66  history> devops_week1/day1/commands_day1.txt
